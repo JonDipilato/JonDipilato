@@ -197,9 +197,9 @@ I build AI-native systems that eliminate manual work — AI agents, local AI, vo
 <div align="center">
 
 <!-- BEGIN YT-JONDIPILATO -->
+[![AI Receptionist Greeting: Keep It To One Breath](https://ytcards.demolab.com/?id=RGQ8N1LmOZQ&title=AI+Receptionist+Greeting%3A+Keep+It+To+One+Breath&lang=en&timestamp=1796256288&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "AI Receptionist Greeting: Keep It To One Breath")](https://www.youtube.com/shorts/RGQ8N1LmOZQ)
 [![Contractor Website: Give Every Service Its Own Page](https://ytcards.demolab.com/?id=p1XdW8AHffM&title=Contractor+Website%3A+Give+Every+Service+Its+Own+Page&lang=en&timestamp=1795910513&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Contractor Website: Give Every Service Its Own Page")](https://www.youtube.com/shorts/p1XdW8AHffM)
 [![AI Answering Your Phone? Ask How To Turn It Off](https://ytcards.demolab.com/?id=SCf-gms02UU&title=AI+Answering+Your+Phone%3F+Ask+How+To+Turn+It+Off&lang=en&timestamp=1795651368&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "AI Answering Your Phone? Ask How To Turn It Off")](https://www.youtube.com/shorts/SCf-gms02UU)
-[![Paying For SEO? Ask What They Changed Last Month](https://ytcards.demolab.com/?id=l5vFcfOppVM&title=Paying+For+SEO%3F+Ask+What+They+Changed+Last+Month&lang=en&timestamp=1795305984&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Paying For SEO? Ask What They Changed Last Month")](https://www.youtube.com/shorts/l5vFcfOppVM)
 <!-- END YT-JONDIPILATO -->
 
 </div>
