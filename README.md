@@ -185,9 +185,9 @@ I build AI-native systems that eliminate manual work — AI agents, local AI, vo
 <div align="center">
 
 <!-- BEGIN YT-NOCODEABODE -->
+[![Looped Qwen 125B on a 12GB GPU.... Is It Actually Smarter?](https://ytcards.demolab.com/?id=XniHPcU4Dxg&title=Looped+Qwen+125B+on+a+12GB+GPU....+Is+It+Actually+Smarter%3F&lang=en&timestamp=1796395746&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Looped Qwen 125B on a 12GB GPU.... Is It Actually Smarter?")](https://www.youtube.com/watch?v=XniHPcU4Dxg)
 [![Bonsai 2.5 vs Inkling 2 Mini on 12GB VRAM.. (I Timed Every Job)](https://ytcards.demolab.com/?id=-bkME5lquOw&title=Bonsai+2.5+vs+Inkling+2+Mini+on+12GB+VRAM..+%28I+Timed+Every+Job%29&lang=en&timestamp=1796137029&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Bonsai 2.5 vs Inkling 2 Mini on 12GB VRAM.. (I Timed Every Job)")](https://www.youtube.com/watch?v=-bkME5lquOw)
 [![One Setting Made Inkling 2 Mini 2.9x Faster on My RTX 4070 SUPER](https://ytcards.demolab.com/?id=xz-8pE45yN0&title=One+Setting+Made+Inkling+2+Mini+2.9x+Faster+on+My+RTX+4070+SUPER&lang=en&timestamp=1795532590&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "One Setting Made Inkling 2 Mini 2.9x Faster on My RTX 4070 SUPER")](https://www.youtube.com/watch?v=xz-8pE45yN0)
-[![Basalt Won't Run on My 12GB RTX 4070.... So I Changed 2 Strata Settings](https://ytcards.demolab.com/?id=t4MJvnzctPY&title=Basalt+Won%27t+Run+on+My+12GB+RTX+4070....+So+I+Changed+2+Strata+Settings&lang=en&timestamp=1795186389&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Basalt Won't Run on My 12GB RTX 4070.... So I Changed 2 Strata Settings")](https://www.youtube.com/watch?v=t4MJvnzctPY)
 <!-- END YT-NOCODEABODE -->
 
 </div>
