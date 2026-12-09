@@ -186,8 +186,8 @@ I build AI-native systems that eliminate manual work — AI agents, local AI, vo
 
 <!-- BEGIN YT-NOCODEABODE -->
 [![Qwen 4 Just Broke My 12GB Speed Record.. (Then I Made It Think)](https://ytcards.demolab.com/?id=lR9CGNNCJc8&title=Qwen+4+Just+Broke+My+12GB+Speed+Record..+%28Then+I+Made+It+Think%29&lang=en&timestamp=1796741710&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Qwen 4 Just Broke My 12GB Speed Record.. (Then I Made It Think)")](https://www.youtube.com/watch?v=lR9CGNNCJc8)
+[![Why I'm Not Paying for a Second AI (Antigravity vs Claude Code)](https://ytcards.demolab.com/?id=gjReLDCB-NY&title=Why+I%27m+Not+Paying+for+a+Second+AI+%28Antigravity+vs+Claude+Code%29&lang=en&timestamp=1796741072&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Why I'm Not Paying for a Second AI (Antigravity vs Claude Code)")](https://www.youtube.com/watch?v=gjReLDCB-NY)
 [![Looped Qwen 125B on a 12GB GPU.... Is It Actually Smarter?](https://ytcards.demolab.com/?id=XniHPcU4Dxg&title=Looped+Qwen+125B+on+a+12GB+GPU....+Is+It+Actually+Smarter%3F&lang=en&timestamp=1796395746&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Looped Qwen 125B on a 12GB GPU.... Is It Actually Smarter?")](https://www.youtube.com/watch?v=XniHPcU4Dxg)
-[![Bonsai 2.5 vs Inkling 2 Mini on 12GB VRAM.. (I Timed Every Job)](https://ytcards.demolab.com/?id=-bkME5lquOw&title=Bonsai+2.5+vs+Inkling+2+Mini+on+12GB+VRAM..+%28I+Timed+Every+Job%29&lang=en&timestamp=1796137029&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Bonsai 2.5 vs Inkling 2 Mini on 12GB VRAM.. (I Timed Every Job)")](https://www.youtube.com/watch?v=-bkME5lquOw)
 <!-- END YT-NOCODEABODE -->
 
 </div>
