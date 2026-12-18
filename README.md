@@ -185,9 +185,9 @@ I build AI-native systems that eliminate manual work — AI agents, local AI, vo
 <div align="center">
 
 <!-- BEGIN YT-NOCODEABODE -->
+[![Qwen 4 35B: Strata vs Magnitude on 12GB.. Same File, Opposite Result](https://ytcards.demolab.com/?id=eT8o0pCoIqg&title=Qwen+4+35B%3A+Strata+vs+Magnitude+on+12GB..+Same+File%2C+Opposite+Result&lang=en&timestamp=1797605108&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Qwen 4 35B: Strata vs Magnitude on 12GB.. Same File, Opposite Result")](https://www.youtube.com/watch?v=eT8o0pCoIqg)
 [![I Added Gemini and Claude to My ChatGPT Chat.. For Real](https://ytcards.demolab.com/?id=k3loup_3y8Y&title=I+Added+Gemini+and+Claude+to+My+ChatGPT+Chat..+For+Real&lang=en&timestamp=1797345154&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "I Added Gemini and Claude to My ChatGPT Chat.. For Real")](https://www.youtube.com/watch?v=k3loup_3y8Y)
 [![Qwen 4 35B Uncensored Never Told Me No.. So I Graded Its Work (12GB)](https://ytcards.demolab.com/?id=DidqvSGNYnA&title=Qwen+4+35B+Uncensored+Never+Told+Me+No..+So+I+Graded+Its+Work+%2812GB%29&lang=en&timestamp=1797001867&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Qwen 4 35B Uncensored Never Told Me No.. So I Graded Its Work (12GB)")](https://www.youtube.com/watch?v=DidqvSGNYnA)
-[![Why I'm Not Paying for a Second AI (Antigravity vs Claude Code)](https://ytcards.demolab.com/?id=gjReLDCB-NY&title=Why+I%27m+Not+Paying+for+a+Second+AI+%28Antigravity+vs+Claude+Code%29&lang=en&timestamp=1796827750&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Why I'm Not Paying for a Second AI (Antigravity vs Claude Code)")](https://www.youtube.com/watch?v=gjReLDCB-NY)
 <!-- END YT-NOCODEABODE -->
 
 </div>
