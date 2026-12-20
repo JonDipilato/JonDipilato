@@ -197,9 +197,9 @@ I build AI-native systems that eliminate manual work — AI agents, local AI, vo
 <div align="center">
 
 <!-- BEGIN YT-JONDIPILATO -->
+[![Marketing Contract: Read the Cancel Section Before You Sign](https://ytcards.demolab.com/?id=zK3zmCQ8YUM&title=Marketing+Contract%3A+Read+the+Cancel+Section+Before+You+Sign&lang=en&timestamp=1797724997&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Marketing Contract: Read the Cancel Section Before You Sign")](https://www.youtube.com/shorts/zK3zmCQ8YUM)
 [![Missed Calls Audit: Count Yours in 10 Minutes](https://ytcards.demolab.com/?id=yS2nrhW0j2M&title=Missed+Calls+Audit%3A+Count+Yours+in+10+Minutes&lang=en&timestamp=1797465668&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Missed Calls Audit: Count Yours in 10 Minutes")](https://www.youtube.com/shorts/yS2nrhW0j2M)
 [![Contractor Website Photos: Real Truck Beats Stock](https://ytcards.demolab.com/?id=haSciFNeWIs&title=Contractor+Website+Photos%3A+Real+Truck+Beats+Stock&lang=en&timestamp=1797120312&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Contractor Website Photos: Real Truck Beats Stock")](https://www.youtube.com/shorts/haSciFNeWIs)
-[![AI Receptionist Should Sort Calls, Not Forward Them](https://ytcards.demolab.com/?id=dsqoxF9mH5Q&title=AI+Receptionist+Should+Sort+Calls%2C+Not+Forward+Them&lang=en&timestamp=1796861257&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "AI Receptionist Should Sort Calls, Not Forward Them")](https://www.youtube.com/shorts/dsqoxF9mH5Q)
 <!-- END YT-JONDIPILATO -->
 
 </div>
