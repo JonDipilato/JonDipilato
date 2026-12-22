@@ -185,9 +185,9 @@ I build AI-native systems that eliminate manual work — AI agents, local AI, vo
 <div align="center">
 
 <!-- BEGIN YT-NOCODEABODE -->
+[![Goodbye Qwen 4!? Muse Glimmer 1.5 30B vs Qwen 4 35B on My 12GB GPU](https://ytcards.demolab.com/?id=f7SzgmPZsdA&title=Goodbye+Qwen+4%21%3F+Muse+Glimmer+1.5+30B+vs+Qwen+4+35B+on+My+12GB+GPU&lang=en&timestamp=1797945281&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Goodbye Qwen 4!? Muse Glimmer 1.5 30B vs Qwen 4 35B on My 12GB GPU")](https://www.youtube.com/watch?v=f7SzgmPZsdA)
 [![Qwen 4 35B: Strata vs Magnitude on 12GB.. Same File, Opposite Result](https://ytcards.demolab.com/?id=eT8o0pCoIqg&title=Qwen+4+35B%3A+Strata+vs+Magnitude+on+12GB..+Same+File%2C+Opposite+Result&lang=en&timestamp=1797605108&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Qwen 4 35B: Strata vs Magnitude on 12GB.. Same File, Opposite Result")](https://www.youtube.com/watch?v=eT8o0pCoIqg)
 [![I Added Gemini and Claude to My ChatGPT Chat.. For Real](https://ytcards.demolab.com/?id=k3loup_3y8Y&title=I+Added+Gemini+and+Claude+to+My+ChatGPT+Chat..+For+Real&lang=en&timestamp=1797345154&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "I Added Gemini and Claude to My ChatGPT Chat.. For Real")](https://www.youtube.com/watch?v=k3loup_3y8Y)
-[![Qwen 4 35B Uncensored Never Told Me No.. So I Graded Its Work (12GB)](https://ytcards.demolab.com/?id=DidqvSGNYnA&title=Qwen+4+35B+Uncensored+Never+Told+Me+No..+So+I+Graded+Its+Work+%2812GB%29&lang=en&timestamp=1797001867&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Qwen 4 35B Uncensored Never Told Me No.. So I Graded Its Work (12GB)")](https://www.youtube.com/watch?v=DidqvSGNYnA)
 <!-- END YT-NOCODEABODE -->
 
 </div>
