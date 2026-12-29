@@ -185,9 +185,9 @@ I build AI-native systems that eliminate manual work — AI agents, local AI, vo
 <div align="center">
 
 <!-- BEGIN YT-NOCODEABODE -->
+[![I Tested NVIDIA's Hidden Local AI Switch on a 12GB GPU... Do This First](https://ytcards.demolab.com/?id=vPZTd5vg8Uc&title=I+Tested+NVIDIA%27s+Hidden+Local+AI+Switch+on+a+12GB+GPU...+Do+This+First&lang=en&timestamp=1798549685&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "I Tested NVIDIA's Hidden Local AI Switch on a 12GB GPU... Do This First")](https://www.youtube.com/watch?v=vPZTd5vg8Uc)
 [![Mistral 5 Nano Doesn't Fit My 12GB GPU.. I Ran It vs Qwen 4 Anyway](https://ytcards.demolab.com/?id=OGV5NCqZsCw&title=Mistral+5+Nano+Doesn%27t+Fit+My+12GB+GPU..+I+Ran+It+vs+Qwen+4+Anyway&lang=en&timestamp=1798210990&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Mistral 5 Nano Doesn't Fit My 12GB GPU.. I Ran It vs Qwen 4 Anyway")](https://www.youtube.com/watch?v=OGV5NCqZsCw)
 [![Goodbye Qwen 4!? Muse Glimmer 1.5 30B vs Qwen 4 35B on My 12GB GPU](https://ytcards.demolab.com/?id=f7SzgmPZsdA&title=Goodbye+Qwen+4%21%3F+Muse+Glimmer+1.5+30B+vs+Qwen+4+35B+on+My+12GB+GPU&lang=en&timestamp=1797950946&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Goodbye Qwen 4!? Muse Glimmer 1.5 30B vs Qwen 4 35B on My 12GB GPU")](https://www.youtube.com/watch?v=f7SzgmPZsdA)
-[![Qwen 4 35B: Strata vs Magnitude on 12GB.. Same File, Opposite Result](https://ytcards.demolab.com/?id=eT8o0pCoIqg&title=Qwen+4+35B%3A+Strata+vs+Magnitude+on+12GB..+Same+File%2C+Opposite+Result&lang=en&timestamp=1797605108&background_color=%23070B14&title_color=%23CBD7E6&stats_color=%238593A6&max_title_lines=1&width=260&border_radius=5 "Qwen 4 35B: Strata vs Magnitude on 12GB.. Same File, Opposite Result")](https://www.youtube.com/watch?v=eT8o0pCoIqg)
 <!-- END YT-NOCODEABODE -->
 
 </div>
